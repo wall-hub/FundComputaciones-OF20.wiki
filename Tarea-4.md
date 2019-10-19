@@ -8,3 +8,4 @@ Fecha de entrega: 1/10/2019
 ![Variable ](https://github.com/danielmena25/FundComputaciones-OF20/blob/master/Variables.PNG?raw=true)
 
 ## Algoritmos orientados a datos 
+
