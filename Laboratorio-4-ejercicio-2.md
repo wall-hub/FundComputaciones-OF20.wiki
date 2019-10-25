@@ -1,0 +1,1 @@
+![Tabla 2](https://raw.githubusercontent.com/wall-hub/FundComputaciones-OF20/master/Miniespecificaciones/tabla2.JPG)
